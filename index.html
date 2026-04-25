@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>开场播报 - 波形编程师·数字信号闯关营</title>
+    <link rel="stylesheet" href="broadcast.css">
+</head>
+<body>
+    <div class="broadcast-container">
+        <!-- 背景 -->
+        <div class="background">
+            <div class="bg-gradient"></div>
+            <div class="floating-shapes">
+                <div class="shape shape-1">∿</div>
+                <div class="shape shape-2">⚡</div>
+                <div class="shape shape-3">📡</div>
+                <div class="shape shape-4">🎵</div>
+            </div>
+        </div>
+
+        <!-- 主要内容区 -->
+        <div class="main-content">
+            <!-- 标题 -->
+            <div class="title-section">
+                <h1 class="main-title">
+                    <span class="title-wave">∿</span>
+                    波形编程师·数字信号闯关营
+                    <span class="title-wave">∿</span>
+                </h1>
+                <p class="subtitle">中国智能科技实验室 专属任务</p>
+            </div>
+
+            <!-- 播报文本区域 -->
+            <div class="speech-bubble" id="speechBubble">
+                <div class="speech-content">
+                    <div class="speaker-icon">🎯</div>
+                    <div class="speech-text" id="speechText">
+                        欢迎来到波形编程师·数字信号闯关营！
+                    </div>
+                </div>
+                <div class="speech-arrow"></div>
+            </div>
+
+            <!-- 任务预览 -->
+            <div class="tasks-preview" id="tasksPreview">
+                <div class="task-card" id="taskCard1" data-level="1">
+                    <div class="task-header">
+                        <span class="task-icon">🎵</span>
+                        <h3>音频编程部</h3>
+                    </div>
+                    <p>调试音频信号波形，优化音量与降噪</p>
+                </div>
+                <div class="task-card" id="taskCard2" data-level="2">
+                    <div class="task-header">
+                        <span class="task-icon">🎮</span>
+                        <h3>游戏引擎部</h3>
+                    </div>
+                    <p>物理振动模拟，优化机甲动作效果</p>
+                </div>
+                <div class="task-card" id="taskCard3" data-level="3">
+                    <div class="task-header">
+                        <span class="task-icon">🛰️</span>
+                        <h3>卫星通信部</h3>
+                    </div>
+                    <p>信号传输优化，修复北斗卫星波形</p>
+                </div>
+            </div>
+
+            <!-- 奖励预览 -->
+            <div class="reward-preview" id="rewardPreview">
+                <div class="reward-icon">🏆</div>
+                <div class="reward-text">
+                    <h4>首席信号工程师</h4>
+                    <p>完成全部挑战即可解锁</p>
+                    <button class="speak-medal-btn" id="speakMedalBtn" style="display: none;">
+                        <span class="speak-icon">🔊</span>
+                        播报勋章
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 控制区域 -->
+        <div class="control-section">
+            <!-- 语音控制 -->
+            <div class="voice-control">
+                <button class="voice-btn" id="voiceBtn">
+                    <span class="voice-icon">🔊</span>
+                    <span class="voice-text">开启语音</span>
+                </button>
+            </div>
+
+            <!-- 进度控制 -->
+            <div class="progress-control">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-text">
+                    <span id="currentStep">0</span> / <span id="totalSteps">5</span>
+                </div>
+            </div>
+
+            <!-- 操作按钮 -->
+            <div class="action-buttons">
+                <button class="skip-btn" id="skipBtn">跳过播报</button>
+                <button class="next-btn" id="nextBtn">下一句</button>
+            </div>
+        </div>
+
+        <!-- 音效提示 -->
+        <div class="sound-effects" id="soundEffects"></div>
+    </div>
+
+    <script src="broadcast.js"></script>
+</body>
+</html>
